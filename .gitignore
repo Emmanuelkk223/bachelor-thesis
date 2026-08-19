@@ -1,0 +1,71 @@
+# --- Python & Environments ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# --- Conda ---
+.conda/
+
+# --- IDE & Editors ---
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# --- Research Data & Datasets ---
+data/raw/*
+data/processed/*
+data/calibration/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/calibration/.gitkeep
+
+# --- Model Checkpoints & Weights ---
+models/*.bin
+models/*.safetensors
+models/*.pt
+models/*.pth
+models/tokenizer*
+models/config*
+*.ckpt
+weights/
+checkpoint-*/
+
+# --- Outputs, Logs & Tracking ---
+outputs/
+logs/
+wandb/
+mlruns/
+tensorboard/
+*.log
+*.csv
+
+# --- Jupyter Notebook Checkpoints ---
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
